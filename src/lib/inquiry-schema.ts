@@ -3,7 +3,11 @@ import { z } from "zod";
 import { inquiryServiceOptions, propertyTypeOptions } from "@/config/siteConfig";
 
 export const inquirySchema = z.object({
-  fullName: z.string().trim().min(2, "Please enter your full name.").max(90, "Name must be 90 characters or less."),
+  fullName: z
+    .string()
+    .trim()
+    .min(2, "Please enter your full name.")
+    .max(90, "Name must be 90 characters or less."),
   phoneNumber: z
     .string()
     .trim()
