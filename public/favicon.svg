@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="kk-fav-gold" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6CC9B" />
+      <stop offset="50%" stop-color="#C7A061" />
+      <stop offset="100%" stop-color="#9E763B" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#231B16" stroke="url(#kk-fav-gold)" stroke-width="2.4" />
+  <rect x="6.5" y="6.5" width="51" height="51" rx="10.5" stroke="#D8B982" stroke-width="1" stroke-opacity="0.42" />
+  <path d="M15 16.5H20.5V30.2L31.4 16.5H38L26.2 31L38.6 47.5H31.8L20.5 32.5V47.5H15V16.5Z" fill="url(#kk-fav-gold)" />
+  <path d="M32.4 16.5H37.8V28.8L47.5 16.5H53.4L42.5 30.2L53.8 47.5H47.6L37.8 32.8V47.5H32.4V16.5Z" fill="#F3E6D0" />
+  <rect x="28.5" y="51.5" width="7" height="1.8" rx="0.9" fill="url(#kk-fav-gold)" />
+</svg>
